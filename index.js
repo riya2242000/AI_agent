@@ -63,5 +63,5 @@ async function runAgent() {
     console.log("🤖", response.choices[0].message.content);
   }
 }
-25
+
 runAgent();
